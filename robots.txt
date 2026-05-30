@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://felipemacedo.com.br/sitemap.xml
+Host: https://felipemacedo.com.br

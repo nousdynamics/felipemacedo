@@ -1,0 +1,19 @@
+{
+  "name": "Felipe Macedo — Mentor e Palestrante",
+  "short_name": "Felipe Macedo",
+  "description": "Empresário, mentor e palestrante. Negócios escaláveis com cultura e gestão de alta performance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5f2",
+  "theme_color": "#f7f5f2",
+  "lang": "pt-BR",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
